@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>TechHub - Electronics Catalogue</title>
+        <link rel="stylesheet" href="base.css">
+        <link rel="stylesheet" href="components.css">
+        <link rel="stylesheet" href="responsive.css">
+    </head>
+    <body>
+        <header class="header">
+            <div class="container">
+                <h1 class="logo">TechHub</h1>
+                <nav class="nav">
+                    <div class="search-container">
+                        <input type="search" id="searchInput" class="search-input" placeholder="Search products..." aria-label="Search products">
+                        <button class="search-btn" aria-label="Search">🔍</button>
+                    </div>
+                    <div class="cart-container">
+                        <button class="cart-btn" id="cartBtn" aria-label="Shopping cart">
+                            🛒 <span class="cart-count" id="cartCount">0</span>
+                        </button>
+                        <div class="cart-total" id="cartTotal">$0.00</div>
+                    </div>
+                </nav>
+            </div>
+        </header>
+
+        <main class="main">
+            <div class="container">
+                <aside class="sidebar">
+                    <section class="filters">
+                        <h2>Filters</h2>
+
+                        <div class="filter-group">
+                            <h3>Category</h3>
+                            <div class="filter-options">
+                                <label class="filter-option">
+                                    <input type="radio" name="category" value="all" checked>
+                                    <span>All Products</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="radio" name="category" value="smartphones">
+                                    <span>Smartphones</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="radio" name="category" value="laptops">
+                                    <span>Laptops</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="radio" name="category" value="tablets">
+                                    <span>Tablets</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="radio" name="category" value="accessories">
+                                    <span>Accessories</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="filter-group">
+                            <h3>Sort By</h3>
+                            <select id="sortSelect" class="sort-select">
+                                <option value="name">Name (A-Z)</option>
+                                <option value="price-low">Price (Low to High)</option>
+                                <option value="price-high">Price (High to Low)</option>
+                                <option value="rating">Rating (Highest)</option>
+                            </select>
+                        </div>
+                    </section>
+                </aside>
+
+                <section class="products-section">
+                    <h2 class="section-title">Our Products</h2>
+                    <div class="products-grid" id="productsGrid">
+                        <!-- Products will be dynamically loaded here -->
+                    </div>
+                    <div class="no-results" id="noResults" style="display: none;">
+                        <p>No products found matching your criteria.</p>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <script src="app.js"></script>
+
+    </body>
+</html>
